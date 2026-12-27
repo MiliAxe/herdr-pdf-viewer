@@ -1,0 +1,23 @@
+{
+  "place": "none",
+  "focusable": true,
+  "link_handlers": [
+    { "kind": "file", "pattern": "(?i)\\.pdf$" }
+  ],
+  "palette": [
+    {
+      "title": "Open PDF (split right)",
+      "command": "pane.split",
+      "args": { "direction": "right", "mod": "pdf-viewer" },
+      "group": "PDF",
+      "words": "pdf viewer document"
+    },
+    {
+      "title": "Open PDF (new tab)",
+      "command": "tab.new",
+      "args": { "name": "PDF", "mod": "pdf-viewer" },
+      "group": "PDF",
+      "words": "pdf viewer document"
+    }
+  ]
+}
